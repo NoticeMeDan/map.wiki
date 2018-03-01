@@ -27,7 +27,11 @@ Ansvaret for logbogen deles mellem gruppemedlemmerne. Logbogen skal opdateres mi
 **Konfliktløsning og beslutninger**
 - Vi bruger så vidt muligt Olsens og Pedersens model for konfliktløsning og beslutninger.
 
-****
+**Rollefordeling**
+- Simon: Process manager
+- Mathias: Ordstyrer/Scrummaster
+- Elias: Systems manager
+- Emil: Kontaktperson
 
 
 
