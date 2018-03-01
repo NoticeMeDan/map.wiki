@@ -24,10 +24,10 @@ Ansvaret for logbogen deles mellem gruppemedlemmerne. Logbogen skal opdateres mi
 **Milestones**
 - Om to uger skal vi oprette milestones til projektet, som opdateres hver 3. uge.
 
-**Konfliktløsning og beslutninger **
+**Konfliktløsning og beslutninger**
 - Vi bruger så vidt muligt Olsens og Pedersens model for konfliktløsning og beslutninger.
 
-
+****
 
 
 
