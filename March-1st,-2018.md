@@ -10,6 +10,8 @@ Ansvaret for logbogen deles mellem gruppemedlemmerne. Logbogen skal opdateres mi
 - Magnus: Timer bruges på algo og design
 
 **Faste mødetidspunkter (mødested ITU)**
-Tirsdag: 9-13
-Torsdag: 9-16
+- Tirsdag: 9-13
+- Torsdag: 9-16
+
+
 
