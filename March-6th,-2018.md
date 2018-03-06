@@ -44,4 +44,18 @@ Mathias model:
 - Code stil:
   - Vi vil så vidt muligt følge 'Clean Code' retningslinjerne kap 1-3
 
+- Spørgsmål til TA (M01TA):
+  - Wiki på noticemedan er det ok?
+  - Har du nogle gode anbefalinger/råd på hvad vi skal gøre her i starte af projektet?
+  - Uoverkommeligt at kigge ind i noticemedan?
 
+Møde (M01TA):
+- Fastlagt hvordan man deler arbejde ud
+- Man skal tænke en del mere på adskillelse. Meget mindre kobling og mere kohesion. Ting skal være et produkt i sig selv.
+- Skrive navne i commit (e.g. Emil/Simon)
+- TA har tid alle dage efter 12.
+- Scrum: arbejde 1-2 uge og lave en release (fokuser på én feature af gangen 'fx korttegning') som KAN KØRES; er nogenlunde stabil.
+- Lav releases hver anden uge.
+- KD-trie: Inddelingen af data (lærer vi om senere)
+- Mercator projection (mange bytter om fra long/lat).
+- Parsing: Openstreetmap (wikipedia).
