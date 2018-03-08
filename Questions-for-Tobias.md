@@ -4,4 +4,4 @@
 - [ ] Er der en måde hvormed man nemt kan exportere wiki?
 
 07-03-18
-- [ ] Vi har haft en forelæsning om float point datatypes og om hvilke fejl der kan ske i forbindelse med at bytte float/double til at regne med. På hvilken måde har det indflydelse på vores projekt (12 cm.)
+- [ ] Vi har haft en forelæsning om float point datatypes og om hvilke fejl der kan ske i forbindelse med at bytte float/double til at regne med. På hvilken måde har det indflydelse på vores projekt (12 cm. i øvelsestimer).
