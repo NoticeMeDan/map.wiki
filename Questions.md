@@ -1,0 +1,11 @@
+06-03-18
+- [ ] Hvad menes der i requirements punkt 2. at vi skal dokumentere det binære format?
+- [ ] Er det tilladt at have alt andet end selv rapporten i et andet format end latex?
+- [ ] Er der en måde hvormed man nemt kan exportere wiki?
+
+07-03-18
+- [ ] Vi har haft en forelæsning om float point datatypes og om hvilke fejl der kan ske i forbindelse med at bytte float/double til at regne med. På hvilken måde har det indflydelse på vores projekt (12 cm. i øvelsestimer).
+
+13-03-18
+Spørgsmål til Mikkel:
+- [ ] Vi skal ikke have objekter i træet men primitive typer. Hvordan takler vi det på den smarteste måde?
