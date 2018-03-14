@@ -8,4 +8,5 @@
 
 13-03-18
 Spørgsmål til Mikkel:
-- [ ] Vi skal ikke have objekter i træet men primitive typer. Hvordan takler vi det på den smarteste måde?
+- [X] Vi skal ikke have objekter i træet men primitive typer. Hvordan takler vi det på den smarteste måde?
+A: Den smarteste (og eneste måde) er at beholde objekter. Man vinder ikke en større performance gevinst ved at iterere referencetyper vs. primitive typer. Så brug objekter!
