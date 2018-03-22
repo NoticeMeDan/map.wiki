@@ -1,10 +1,15 @@
 ## Interfaces ##
 
-`public interface MapObjectInterface {
+### MapObjectInterface
+```java
+public interface MapObjectInterface {
     OSMType getOSMType();
     Path getPath();
-}`
-
-`public interface MapObjectBuilderInterface {
+}
+```
+### MapObjectBuilderInterface
+```java
+public interface MapObjectBuilderInterface {
     EnumMap<OSMType, MapObject> getMapObjectsByType();
-}`
+}
+```
