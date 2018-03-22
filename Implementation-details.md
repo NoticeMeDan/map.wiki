@@ -13,3 +13,10 @@ public interface MapObjectBuilderInterface {
     Map<OSMType, MapObject> getMapObjectsByType();
 }
 ```
+
+### OSMType
+```java
+public enum OSMType {
+ROAD, HIGHWAY, WATER, TREE, GRASSLAND, SAND, BUILDING, UNKNOWN;
+}
+```
