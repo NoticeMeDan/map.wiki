@@ -6,5 +6,5 @@
 }`
 
 `public interface MapObjectBuilderInterface {
-    List<MapObject> getMapObjects();
+    EnumMap<OSMType, MapObject> getMapObjectsByType();
 }`
