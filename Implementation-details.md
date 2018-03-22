@@ -4,7 +4,7 @@
 ```java
 public interface MapObjectInterface {
     OSMType getOSMType();
-    List<Point2D> getPoints;
+    List<Point2D> getPoints();
 }
 ```
 ### MapObjectBuilderInterface
