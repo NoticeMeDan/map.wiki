@@ -10,7 +10,7 @@ public interface MapObjectInterface {
 ### MapObjectBuilderInterface
 ```java
 public interface MapObjectBuilderInterface {
-    Map<OSMType, MapObject> getMapObjectsByType();
+    Map<OSMType, List<MapObject>> getMapObjectsByType();
 }
 ```
 
