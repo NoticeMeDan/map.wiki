@@ -10,6 +10,6 @@ public interface MapObjectInterface {
 ### MapObjectBuilderInterface
 ```java
 public interface MapObjectBuilderInterface {
-    EnumMap<OSMType, MapObject> getMapObjectsByType();
+    Map<OSMType, MapObject> getMapObjectsByType();
 }
 ```
