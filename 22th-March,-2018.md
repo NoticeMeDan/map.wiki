@@ -17,4 +17,7 @@ Dagens arbejde:
 @Magnus arbejde på at tegne kort  
 @Simon arbejde på at bygge OSM objekter fra XML POJO's  
 
-@Simon, @Magnus, @Emil ses herinde igen lørdag.
+@Simon, @Magnus, @Emil på ITU igen lørdag.
+---
+
+Diskussion: abstrahere metode med mange parametre (som strider imod princippet fra Clean Code.) men så kort kode vs. at opdele metoderne så det fylder flere linjers kode og måske er mindre vedligholdelsesvenligt men måske også mindre forståeligt?
