@@ -7,6 +7,7 @@ Dagens arbejde:
 - Indlæse data fra en zipped OSM fil (udover blot at læse den rå XML fil)
 @Emil 
 - Undersøgt muligheden for håndkode GUI i fxml. Konkluderede at dette ville være ambitiøst og at det ville være langt nemmere at definere brugergrænsefladen i Scene Builder (og evt. ændre i den generede kode i stedet.)
+- Lavet skitser af brugergrænsefladen og designet interaktionsmønster med kort.
 @Magnus
 - Integrering af nye tegne metode (optimering af måden der tegnes og navigeres i kort på)
 - Refaktoreret kode (især navngivet variabelnavne).
