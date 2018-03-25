@@ -1,6 +1,6 @@
 ## Interfaces ##
 
-### MapObjectBuilderInterface
+### MapObjectCreatorInterface
 ```java
 public interface MapObjectCreaterInterface {
     Map<OSMType, List<MapObject>> getMapObjectsByType();
