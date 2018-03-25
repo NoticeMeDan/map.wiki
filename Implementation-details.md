@@ -1,15 +1,8 @@
 ## Interfaces ##
 
-### MapObjectInterface
-```java
-public interface MapObjectInterface {
-    OSMType getOSMType();
-    List<Point2D> getPoints();
-}
-```
 ### MapObjectBuilderInterface
 ```java
-public interface MapObjectBuilderInterface {
+public interface MapObjectCreaterInterface {
     Map<OSMType, List<MapObject>> getMapObjectsByType();
 }
 ```
