@@ -16,7 +16,7 @@ ROAD, HIGHWAY, WATER, TREE, GRASSLAND, SAND, BUILDING, UNKNOWN;
 
 ### Forest
 ```java
-public interface Forrest {
+public interface ForrestInterface {
     //Returns all map objects within query range
     public ArrayList<MapObject> rangeSearch(Rect query, double zoomLevel);
 
