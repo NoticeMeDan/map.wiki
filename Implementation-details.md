@@ -13,3 +13,14 @@ public enum OSMType {
 ROAD, HIGHWAY, WATER, TREE, GRASSLAND, SAND, BUILDING, UNKNOWN;
 }
 ```
+
+### Forest
+```java
+public interface Forrest {
+    //Returns all map objects within query range
+    public ArrayList<MapObject> rangeSearch(Rect query, zoomLevel);
+
+    //Return the nearst map object of specified point
+    public MapObject nearestNeighbor(double x, double y);
+}
+```
