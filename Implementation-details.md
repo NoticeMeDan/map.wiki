@@ -2,7 +2,7 @@
 
 ### MapObjectBuilderInterface
 ```java
-public interface MapObjectBuilderInterface {
+public interface MapObjectCreaterInterface {
     Map<OSMType, List<MapObject>> getMapObjectsByType();
     List<CoastlineObject> getListOfCoastlineObjects();
 }
