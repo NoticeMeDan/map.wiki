@@ -4,6 +4,7 @@
 ```java
 public interface MapObjectBuilderInterface {
     Map<OSMType, List<MapObject>> getMapObjectsByType();
+    List<CoastlineObject> getListOfCoastlineObjects();
 }
 ```
 
