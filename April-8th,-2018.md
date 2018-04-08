@@ -9,3 +9,9 @@
 Overvejelser:
 - Range search er ikke færdig: På nuværende tidspunkt vil range search tage udgangspunkt i gennemsnitspunktet for et objekt. Dette kan dog have visse problemer med lange objekter såsom veje. Hvis det søgeareal som man befinder sig inden for ikke indeholder et elements gennemsnitspunkt vil denne ikke blive returneret også selvom andre dele af elementet befinder sig inden for søgearealet. 
   - En mulig løsning vi skal implementere er en range search som laver flere søgninger i KDtræerne med et søgeareal som bliver mindre og mindre som man når det egentligt efterspurgte areal. For hver søgning skal man så spørge om det enkelte map objects boundingbox stadigvæk er inden for søgearealet og hvis det er det så skal objektet beholdes.
+
+Release notes for Release #2:
+- Implementere KDTree og Forest klasse som har ansvaret for at holde på al data, som skal tegnes. Muliggøre søgning i en 'skov' af kd-træer.
+- Gjort muligt at tegne selektiv data i map canvas ved at søge i forest af kd-træ ud fra view portens position på kortet.
+- Udvidet MapObjekt klassen til at holde en rækker informationer der er nødvendigt for opstilling af det givne objekt i et kd-træ og for at tegne objektet senere hen i canvas.
+- Til dels implementeret coastlines (fungerer fx på Bornholm) men stadigvæk problemer med flere øer.
