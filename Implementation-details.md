@@ -22,7 +22,7 @@ public interface ForrestInterface {
     public List<MapObject> rangeSearch(Rect query);
 
     //Future implementation!!
-    //public List<MapObject> rangeSearch(Rect query, double zoomLevel);
+    //public List<MapObject> rangeSearch(Rect searchQuery, double zoomLevel);
 
     //Return the nearst map object of specified point
     public MapObject nearestNeighbor(double x, double y);
