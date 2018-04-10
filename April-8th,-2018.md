@@ -5,6 +5,7 @@
 @Magnus
 @Simon
 @Mathias
+- Læst op på RadixTree implementering og AddressParseren. Kigget på Drag funktion og Zoom funktion til kortet
 
 Overvejelser:
 - Range search er ikke færdig: På nuværende tidspunkt vil range search tage udgangspunkt i gennemsnitspunktet for et objekt. Dette kan dog have visse problemer med lange objekter såsom veje. Hvis det søgeareal som man befinder sig inden for ikke indeholder et elements gennemsnitspunkt vil denne ikke blive returneret også selvom andre dele af elementet befinder sig inden for søgearealet. 
