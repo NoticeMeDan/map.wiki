@@ -3,6 +3,10 @@
 - Lavet unittests ift. range search i Forest klassen. Disse har tilstrækkeligt verificeret at Forest klassens range search fungerer som det skal.
 
 @Magnus
+- Arbejdet på zoom og panning hele dagen.
+- Arbejdet videre på at få det til at søge i kd-træet og tegne derefter (det virker nu).
+- Fik fikset panning lagging bug, men der er stadig noget små bugs når man trækker rundt på kortet.
+- Har testet en masse forskellige zoom-metoder af.
 
 @Simon
 - Har siddet med coastline stitcher hele dagen.
