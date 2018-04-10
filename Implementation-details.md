@@ -1,6 +1,7 @@
 ## Interfaces ##
 
 ### MapObjectBuilderInterface
+
 ```java
 public interface MapObjectCreaterInterface {
     Map<OSMType, List<MapObject>> getMapObjectsByType();
@@ -11,7 +12,7 @@ public interface MapObjectCreaterInterface {
 ### OSMType
 ```java
 public enum OSMType {
-ROAD, HIGHWAY, WATER, TREE, GRASSLAND, SAND, BUILDING, UNKNOWN;
+   ROAD, HIGHWAY, WATER, TREE, GRASSLAND, SAND, BUILDING, COASTLINE, TREE_ROW, HEATH, PLAYGROUND, GARDEN, PARK, UNKNOWN
 }
 ```
 
