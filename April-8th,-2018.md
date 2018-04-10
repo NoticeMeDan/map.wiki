@@ -3,7 +3,13 @@
 - Lavet unittests ift. range search i Forest klassen. Disse har tilstrækkeligt verificeret at Forest klassens range search fungerer som det skal.
 
 @Magnus
+
 @Simon
+- Har siddet med coastline stitcher hele dagen.
+Fik oprettet UnitTest klasse og fik udarbejdet en metode som kunne stitche nogenlunde korrekt.
+Der er stadig problemer med metoden, men det kigger jeg tilbage på, på tirsdag.
+
+
 @Mathias
 
 Overvejelser:
