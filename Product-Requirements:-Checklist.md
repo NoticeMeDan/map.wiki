@@ -8,9 +8,9 @@ documented in the report.
 - [ ] allow the user to add something to the map, e.g., points of interest.
 - [ ] include a default binary file embedded in the jar file, to be loaded if no other input file is given
 at start-up.
-- [ ] draw all roads in the loaded map dataset, using different colors to indicate types of road.
+- [x] draw all roads in the loaded map dataset, using different colors to indicate types of road.
 - [ ] where appropriate, draw additional cartographic elements.
-- [ ] allow the user to focus on a specific area on the map, either by drawing a rectangle and
+- [x] allow the user to focus on a specific area on the map, either by drawing a rectangle and
 zooming to it, or by zooming in the map and pan the map afterwards.
 - [ ] adjust the layout when the size of the window changes.
 - [ ] unobtrusively show (either continuously or on hover) the name of the road closest to the mouse
