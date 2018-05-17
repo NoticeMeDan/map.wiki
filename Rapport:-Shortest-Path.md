@@ -1,4 +1,6 @@
-- Bellman Ford / Dijkstra / A*
+- Overvejelser og analyse
+   - Belmann Ford
+   - Dijkstra / A*
 - Graf / Netværk
    - Directed / undirected / weighted
    - Vertex (PathNode)
