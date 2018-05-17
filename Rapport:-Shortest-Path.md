@@ -1,0 +1,14 @@
+- Bellman Ford / Dijkstra / A*
+- Graf / Netværk
+   - Directed / undirected / weighted
+   - Vertex (PathNode)
+   - Edge (PathEdge)
+- Performance
+   - Asymptotisk analyse
+   - Armotisering
+- Forbedringer
+   - A*
+   - Optimering af ruteberegning
+   - Præcisering af tidsestimat
+   - Pladsoptimering
+- Konklussion
